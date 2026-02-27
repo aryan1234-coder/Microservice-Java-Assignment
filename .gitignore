@@ -1,0 +1,80 @@
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+pom.xml.bak
+release.properties
+dependency-reduced-pom.xml
+.flattened-pom.xml
+*.jar
+*.war
+*.zip
+*.tar.gz
+
+# IDE - Eclipse
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+# IDE - IntelliJ
+.idea/
+*.iml
+*.iws
+*.ipr
+*.ids
+*.orig
+
+# IDE - VS Code
+.vscode/
+*.swp
+*.swo
+*~
+
+# IDE - NetBeans
+nbproject/
+.nb-gradle/
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Build
+build/
+out/
+*.log
+*.jar
+!.mvn/wrapper/maven-wrapper.jar
+
+# Local environment
+.env
+.env.local
+
+# H2 Database (in-memory, recreated on startup)
+*.mv.db
+*.trace.db
+
+# Node (if using Node for any frontend)
+node_modules/
+npm-debug.log
+
+# Miscellaneous
+*.class
+*.tmp
+*.bak
+.classpath
+.factorypath
+.project
+.settings/
+bin/
+*.log
+
